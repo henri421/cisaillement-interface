@@ -47,36 +47,36 @@
         <form id="formulaire" autocomplete="off">
           <fieldset>
             <legend>Sollicitation et section composite</legend>
-            <label><span>V<sub>Ed</sub> (kN)</span><input type="text" inputmode="decimal" data-champ="VEd" /></label>
-            <label><span>&beta;, part dans le béton de reprise</span><input type="text" inputmode="decimal" data-champ="beta" /></label>
-            <label><span>z, bras de levier (mm)</span><input type="text" inputmode="decimal" data-champ="z" /></label>
-            <label><span>b<sub>i</sub>, largeur de l'interface (mm)</span><input type="text" inputmode="decimal" data-champ="bi" /></label>
-            <label><span>&sigma;<sub>n</sub> (MPa, compression +)</span><input type="text" inputmode="decimal" data-champ="sigmaN" /></label>
+            <label><span data-aide="VEd">V<sub>Ed</sub> (kN)</span><input type="text" inputmode="decimal" data-champ="VEd" /></label>
+            <label><span data-aide="beta">&beta;, part dans le béton de reprise</span><input type="text" inputmode="decimal" data-champ="beta" /></label>
+            <label><span data-aide="z">z, bras de levier (mm)</span><input type="text" inputmode="decimal" data-champ="z" /></label>
+            <label><span data-aide="bi">b<sub>i</sub>, largeur de l'interface (mm)</span><input type="text" inputmode="decimal" data-champ="bi" /></label>
+            <label><span data-aide="sigmaN">&sigma;<sub>n</sub> (MPa, compression +)</span><input type="text" inputmode="decimal" data-champ="sigmaN" /></label>
           </fieldset>
 
           <fieldset>
             <legend>Interface et matériaux</legend>
             <label
-              ><span>État de surface</span>
+              ><span data-aide="rugosite">État de surface</span>
               <select data-champ="rugosite" data-role="rugosite"></select>
             </label>
-            <label><span>f<sub>ck</sub>, plus faible des bétons (MPa)</span><input type="text" inputmode="decimal" data-champ="fck" /></label>
-            <label><span>f<sub>yk</sub> (MPa)</span><input type="text" inputmode="decimal" data-champ="fyk" /></label>
-            <label><span>Annexe nationale (EC2 2004)</span><select data-champ="annexe" data-role="annexe"></select></label>
+            <label><span data-aide="fck">f<sub>ck</sub>, plus faible des bétons (MPa)</span><input type="text" inputmode="decimal" data-champ="fck" /></label>
+            <label><span data-aide="fyk">f<sub>yk</sub> (MPa)</span><input type="text" inputmode="decimal" data-champ="fyk" /></label>
+            <label><span data-aide="annexe">Annexe nationale (EC2 2004)</span><select data-champ="annexe" data-role="annexe"></select></label>
             <p class="avertissement" data-role="bandeau-annexe" hidden></p>
-            <label><span>α<sub>cc</sub> (EC2 2004, 3.1.6)</span><input type="text" inputmode="decimal" data-champ="alphaCc" /></label>
-            <label><span>α<sub>ct</sub> (EC2 2004, 3.1.6)</span><input type="text" inputmode="decimal" data-champ="alphaCt" /></label>
+            <label><span data-aide="alphaCc">α<sub>cc</sub> (EC2 2004, 3.1.6)</span><input type="text" inputmode="decimal" data-champ="alphaCc" /></label>
+            <label><span data-aide="alphaCt">α<sub>ct</sub> (EC2 2004, 3.1.6)</span><input type="text" inputmode="decimal" data-champ="alphaCt" /></label>
           </fieldset>
 
           <fieldset>
             <legend>Armatures de couture</legend>
-            <label><span>A<sub>si</sub> (mm&sup2;/m)</span><input type="text" inputmode="decimal" data-champ="Asi" /></label>
-            <label><span>&alpha;, angle avec l'interface (&deg;)</span><input type="text" inputmode="decimal" data-champ="alpha" /></label>
+            <label><span data-aide="Asi">A<sub>si</sub> (mm&sup2;/m)</span><input type="text" inputmode="decimal" data-champ="Asi" /></label>
+            <label><span data-aide="alpha">&alpha;, angle avec l'interface (&deg;)</span><input type="text" inputmode="decimal" data-champ="alpha" /></label>
             <div class="groupe" data-groupe="2023">
-              <label class="case"><input type="checkbox" data-champ="armaturesAncrees" /><span>Ancrées pour développer f<sub>yd</sub> (8.76)</span></label>
+              <label class="case"><input type="checkbox" data-champ="armaturesAncrees" /><span data-aide="armaturesAncrees">Ancrées pour développer f<sub>yd</sub> (8.76)</span></label>
             </div>
             <div class="groupe" data-groupe="2004">
-              <label class="case"><input type="checkbox" data-champ="dynamique" /><span>Charges dynamiques ou de fatigue (c / 2)</span></label>
+              <label class="case"><input type="checkbox" data-champ="dynamique" /><span data-aide="dynamique">Charges dynamiques ou de fatigue (c / 2)</span></label>
             </div>
           </fieldset>
 

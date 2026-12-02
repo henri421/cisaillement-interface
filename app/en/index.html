@@ -47,36 +47,36 @@
         <form id="formulaire" autocomplete="off">
           <fieldset>
             <legend>Action and composite section</legend>
-            <label><span>V<sub>Ed</sub> (kN)</span><input type="text" inputmode="decimal" data-champ="VEd" /></label>
-            <label><span>&beta;, share in the new concrete</span><input type="text" inputmode="decimal" data-champ="beta" /></label>
-            <label><span>z, lever arm (mm)</span><input type="text" inputmode="decimal" data-champ="z" /></label>
-            <label><span>b<sub>i</sub>, width of the interface (mm)</span><input type="text" inputmode="decimal" data-champ="bi" /></label>
-            <label><span>&sigma;<sub>n</sub> (MPa, compression +)</span><input type="text" inputmode="decimal" data-champ="sigmaN" /></label>
+            <label><span data-aide="VEd">V<sub>Ed</sub> (kN)</span><input type="text" inputmode="decimal" data-champ="VEd" /></label>
+            <label><span data-aide="beta">&beta;, share in the new concrete</span><input type="text" inputmode="decimal" data-champ="beta" /></label>
+            <label><span data-aide="z">z, lever arm (mm)</span><input type="text" inputmode="decimal" data-champ="z" /></label>
+            <label><span data-aide="bi">b<sub>i</sub>, width of the interface (mm)</span><input type="text" inputmode="decimal" data-champ="bi" /></label>
+            <label><span data-aide="sigmaN">&sigma;<sub>n</sub> (MPa, compression +)</span><input type="text" inputmode="decimal" data-champ="sigmaN" /></label>
           </fieldset>
 
           <fieldset>
             <legend>Interface and materials</legend>
             <label
-              ><span>Surface condition</span>
+              ><span data-aide="rugosite">Surface condition</span>
               <select data-champ="rugosite" data-role="rugosite"></select>
             </label>
-            <label><span>f<sub>ck</sub>, weaker of the two concretes (MPa)</span><input type="text" inputmode="decimal" data-champ="fck" /></label>
-            <label><span>f<sub>yk</sub> (MPa)</span><input type="text" inputmode="decimal" data-champ="fyk" /></label>
-            <label><span>National Annex (EC2 2004)</span><select data-champ="annexe" data-role="annexe"></select></label>
+            <label><span data-aide="fck">f<sub>ck</sub>, weaker of the two concretes (MPa)</span><input type="text" inputmode="decimal" data-champ="fck" /></label>
+            <label><span data-aide="fyk">f<sub>yk</sub> (MPa)</span><input type="text" inputmode="decimal" data-champ="fyk" /></label>
+            <label><span data-aide="annexe">National Annex (EC2 2004)</span><select data-champ="annexe" data-role="annexe"></select></label>
             <p class="avertissement" data-role="bandeau-annexe" hidden></p>
-            <label><span>α<sub>cc</sub> (EC2 2004, 3.1.6)</span><input type="text" inputmode="decimal" data-champ="alphaCc" /></label>
-            <label><span>α<sub>ct</sub> (EC2 2004, 3.1.6)</span><input type="text" inputmode="decimal" data-champ="alphaCt" /></label>
+            <label><span data-aide="alphaCc">α<sub>cc</sub> (EC2 2004, 3.1.6)</span><input type="text" inputmode="decimal" data-champ="alphaCc" /></label>
+            <label><span data-aide="alphaCt">α<sub>ct</sub> (EC2 2004, 3.1.6)</span><input type="text" inputmode="decimal" data-champ="alphaCt" /></label>
           </fieldset>
 
           <fieldset>
             <legend>Reinforcement across the interface</legend>
-            <label><span>A<sub>si</sub> (mm&sup2;/m)</span><input type="text" inputmode="decimal" data-champ="Asi" /></label>
-            <label><span>&alpha;, angle to the interface (&deg;)</span><input type="text" inputmode="decimal" data-champ="alpha" /></label>
+            <label><span data-aide="Asi">A<sub>si</sub> (mm&sup2;/m)</span><input type="text" inputmode="decimal" data-champ="Asi" /></label>
+            <label><span data-aide="alpha">&alpha;, angle to the interface (&deg;)</span><input type="text" inputmode="decimal" data-champ="alpha" /></label>
             <div class="groupe" data-groupe="2023">
-              <label class="case"><input type="checkbox" data-champ="armaturesAncrees" /><span>Anchored to develop f<sub>yd</sub> (8.76)</span></label>
+              <label class="case"><input type="checkbox" data-champ="armaturesAncrees" /><span data-aide="armaturesAncrees">Anchored to develop f<sub>yd</sub> (8.76)</span></label>
             </div>
             <div class="groupe" data-groupe="2004">
-              <label class="case"><input type="checkbox" data-champ="dynamique" /><span>Dynamic or fatigue loads (c / 2)</span></label>
+              <label class="case"><input type="checkbox" data-champ="dynamique" /><span data-aide="dynamique">Dynamic or fatigue loads (c / 2)</span></label>
             </div>
           </fieldset>
 
